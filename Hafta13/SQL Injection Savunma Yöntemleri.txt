@@ -1,0 +1,11 @@
+SQL Injection Savunma Yöntemleri
+Birincil Savunma Yöntemleri
+ - Parametreli Sorgular
+ - ORM Kullanımı
+ - Stored Procedures Kullanımı
+ - Beyaz liste tabanlı doğrulama
+İkincil Savunma Yöntemleri
+ - En az yetki prensibi
+ - Hata mesajlarının gizlenmesi
+ - Web uygulama güvenlik duvarı kullanımı
+ - Otomatik kod ve güvenlik taramaları
